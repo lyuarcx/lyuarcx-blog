@@ -104,7 +104,7 @@ pnpm dev
 
 ### 精选项目
 
-本站首页的**Selected Work**区块由 `app/page.tsx` 中的 `ProjectsBlock` 组件控制，通过 `slugs` 数组指定要展示的项目,个人资料界面的**Featured Projects**区块由`app/about/page.tsx`中的`slugs`数组控制：
+本站首页的**Selected Work**区块由 `app/page.tsx` 中的 `ProjectsBlock` 组件控制，通过 `slugs` 数组指定要展示的项目。个人资料界面的**Featured Projects**区块由`app/about/page.tsx`中的`slugs`数组控制：
 
 ```tsx
 <ProjectsBlock slugs={["portfolio", "AI Chat", "task-manager"]} />;
@@ -157,7 +157,7 @@ MDX 插件配置位于 `next.config.ts`。文章加载与元数据读取逻辑�
 
 ### 部署
 
-项目可部署到支持 Next.js 的平台，例如 [Vercel](https://vercel.com/)。将仓库导入平台，使用默认的 Next.js 构建设置即可；如需自行部署，可运行 `pnpm build` 后使用 `pnpm start` 启动生产服务。部署前请确认个人内容、PDF 和外部链接均已更新。
+项目可部署到支持 Next.js 的平台，例如[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flyuarcx%2Flyuarcx-blog&project-name=lyuarcx-blog&repository-name=lyuarcx-blog)。如需自行部署，可运行 `pnpm build` 后使用 `pnpm start` 启动生产服务。部署前请确认个人内容、PDF 和外部链接均已更新。
 
 ### 开源许可
 
@@ -260,7 +260,7 @@ Available scripts:
 5. **Resume PDF:** Add your PDF to `public/` and update the PDF paths on the home and about pages. `public/example.pdf` is a sample file.
 6. **Site metadata:** Review and update the title, description, and other metadata in `app/layout.tsx`.
 
-### Featured Projects on the Homepage
+### Featured Projects
 
 The **Selected Work** section on the homepage is controlled by the `ProjectsBlock` component in `app/page.tsx`, which specifies the projects to display via the `slugs` array. The **Featured Projects** section on the profile page is controlled by the `slugs` array in `app/about/page.tsx`:
 
@@ -315,7 +315,7 @@ MDX plugins are configured in `next.config.ts`. Post loading and metadata retrie
 
 ### Deployment
 
-The project can be deployed to any platform that supports Next.js, such as [Vercel](https://vercel.com/). Import the repository and use the standard Next.js build settings. For a self-managed deployment, run `pnpm build` and then `pnpm start`. Make sure to update your personal content, PDF, and external links before deploying.
+The project can be deployed to any platform that supports Next.js, such as [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flyuarcx%2Flyuarcx-blog&project-name=lyuarcx-blog&repository-name=lyuarcx-blog). For a self-managed deployment, run `pnpm build` and then `pnpm start`. Make sure to update your personal content, PDF, and external links before deploying.
 
 ### License
 
