@@ -1,0 +1,72 @@
+export const metadata = {
+  title: "Research Notes — Multilingual Search",
+  description: "A bilingual research note template covering hypotheses, experiment design and findings.",
+  date: "2026-12-27",
+  tags: ["研究", "Research", "Search"],
+  category: "知识管理 / Knowledge Base",
+  author: "Lyuarcx",
+  draft: false,
+};
+
+# Research Notes: Multilingual Search
+
+## 1. 研究问题 / Research Question
+
+How should a knowledge base handle search across documents written in Chinese and English?
+
+当一篇文档包含中英文混合内容时，如何提升检索的准确性与可解释性？
+
+## 2. 研究假设 / Hypotheses
+
+1. Language-aware tokenization may improve retrieval quality.
+2. 同义词扩展可能改善搜索召回率。
+3. Mixed-language queries should return relevant documents from both languages.
+4. 搜索结果应展示命中的上下文片段。
+
+## 3. 实验设计 / Experiment Design
+
+| Case | Input | Expected behavior |
+|---|---|---|
+| A | `meeting notes` | Match English title and body |
+| B | `会议纪要` | Match Chinese content |
+| C | `product meeting 会议` | Support mixed-language query |
+| D | `API 使用指南` | Match technical documentation |
+
+## 4. 数据结构示例 / Data Model
+
+```typescript
+type SearchDocument = {
+  id: string;
+  title: string;
+  body: string;
+  languageHints: Array<"zh" | "en">;
+  updatedAt: string;
+};
+```
+
+## 5. 检索流程 / Search Workflow
+
+```mermaid
+flowchart TD
+    A[Query / 输入查询] --> B[Normalize / 文本标准化]
+    B --> C[Tokenize / 分词]
+    C --> D[Retrieve / 检索]
+    D --> E[Rank / 结果排序]
+    E --> F[Show snippets / 展示摘要]
+```
+
+## 6. 初步观察 / Initial Observations
+
+> [!IMPORTANT]
+> 以下为示例研究记录，不代表真实实验结果。
+
+- Exact phrase matching is useful for titles and identifiers.
+- 中英文混合文档需要统一的文本标准化策略。
+- Search snippets help users understand why a result was returned.
+
+## 7. 后续工作 / Next Steps
+
+- [ ] Build a bilingual test corpus.
+- [ ] 为中文和英文分别准备测试样本。
+- [ ] Compare exact-match and semantic retrieval.
+- [ ] Evaluate precision and recall.

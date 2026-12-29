@@ -1,0 +1,85 @@
+export const metadata = {
+  title: "智能笔记应用 — Product Requirements",
+  description: "A product requirements document for a lightweight note-taking app.",
+  date: "2026-12-27",
+  tags: ["产品", "Product", "PRD"],
+  category: "产品文档 / Product Documentation",
+  author: "Lyuarcx",
+  draft: false,
+};
+
+# 智能笔记应用 / Smart Notes
+
+> **产品愿景 / Product vision:** Make capturing and organizing ideas effortless.
+>
+> 为个人和小团队提供一个简单、高效的知识记录工具。
+
+## 1. 项目背景 / Background
+
+Users currently store notes across chat apps, documents, and local files. This fragmentation makes information difficult to retrieve.
+
+目前用户的笔记分散在多个平台，缺少统一的管理和搜索入口。
+
+## 2. 产品目标 / Goals
+
+- Create a note in fewer than 3 interactions.
+- 支持全文搜索、标签和文件夹。
+- Provide a clean and responsive user interface.
+- 降低新用户的学习成本。
+
+## 3. 用户故事 / User Stories
+
+| ID | User story | Priority |
+|---|---|---|
+| US-01 | As a user, I can create a note quickly. | P0 |
+| US-02 | 用户可以为笔记添加标签。 | P0 |
+| US-03 | As a user, I can search notes by keyword. | P1 |
+| US-04 | 用户可以收藏重要笔记。 | P1 |
+
+## 4. 核心功能 / Core Features
+
+### 4.1 创建笔记 / Create a Note
+
+Users can enter a title and body, then save the note.
+
+**验收标准 / Acceptance criteria**
+
+- [ ] 标题或正文至少填写一项。
+- [ ] Show a confirmation after successful save.
+- [ ] 保存失败时保留已输入内容。
+
+### 4.2 搜索 / Search
+
+Search should match both note titles and body content.
+
+- 支持关键词搜索。
+- Highlight matched keywords in results.
+- 搜索无结果时显示空状态提示。
+
+## 5. 用户流程 / User Flow
+
+```mermaid
+flowchart TD
+    A[Open Notes / 打开笔记] --> B[Create / 新建]
+    B --> C[Enter content / 输入内容]
+    C --> D{Valid? / 是否有效}
+    D -->|Yes| E[Save / 保存]
+    D -->|No| F[Show hint / 显示提示]
+    F --> C
+```
+
+## 6. 界面文案 / UI Copy
+
+| Context | 中文 | English |
+|---|---|---|
+| Save | 保存 | Save |
+| Cancel | 取消 | Cancel |
+| Search | 搜索 | Search |
+| Empty state | 暂无笔记 | No notes yet |
+| Delete confirmation | 确认删除？ | Are you sure you want to delete this? |
+
+## 7. 待确认事项 / Open Questions
+
+1. Should offline editing be included in the MVP?
+2. 是否需要支持团队共享空间？
+3. What is the maximum attachment size?

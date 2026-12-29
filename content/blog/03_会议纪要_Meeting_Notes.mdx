@@ -1,0 +1,64 @@
+export const metadata = {
+  title: "Weekly Product Sync — 产品周会纪要",
+  description: "A bilingual meeting note template with agenda, decisions and action items.",
+  date: "2026-12-27",
+  tags: ["会议", "Meeting", "工作"],
+  category: "工作文档 / Work",
+  author: "Lyuarcx",
+  draft: false,
+};
+
+# Weekly Product Sync / 产品周会纪要
+
+**Date:** 2026-12-27  
+**Attendees:** Product, Design, Engineering  
+**会议目标：** 确认本周交付范围与待解决问题。
+
+## 1. 会议议程 / Agenda
+
+1. Review last week's action items.
+2. Confirm MVP scope.
+3. Discuss localization and UI issues.
+4. 确认下周负责人和交付时间。
+
+## 2. 讨论内容 / Discussion
+
+### Localization / 多语言适配
+
+- English copy is ready for review.
+- 中文长文本在窄屏设备上需要检查换行效果。
+- Ensure consistent terminology across the product.
+
+### Release Scope / 发布范围
+
+The team agreed to keep advanced export out of the first release.
+
+第一版优先保证核心创建、编辑和搜索流程稳定。
+
+## 3. 决策事项 / Decisions
+
+| Decision | Owner | Due date |
+|---|---|---|
+| Freeze MVP scope | Product | Dec 29 |
+| Review UI copy | Design | Dec 30 |
+| Complete API error mapping | Engineering | Dec 31 |
+
+## 4. 待办事项 / Action Items
+
+- [ ] Product: publish final scope.
+- [ ] Design：检查窄屏下的中文排版。
+- [ ] Engineering: complete API error mapping.
+- [ ] QA：整理测试结果并提交缺陷清单。
+
+## 5. 风险与问题 / Risks
+
+> [!WARNING]
+> The current test data does not cover all permission scenarios. 当前测试数据尚未覆盖全部权限场景。
+
+## 6. 暂存议题 / Parking Lot
+
+Items that are not blocking the current release:
+
+- Dark mode / 深色模式
+- Offline access / 离线访问
+- Advanced export / 高级导出
