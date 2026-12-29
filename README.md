@@ -1,4 +1,4 @@
-# Lyuarcx — Personal Portfolio & MDX Blog
+# Lyuarcx-Blog
 
 > A personal portfolio and blog starter built with Next.js, shadcn/ui, and MDX.
 > 基于 Next.js、shadcn/ui 和 MDX 构建的个人作品集与博客模板。
@@ -157,7 +157,11 @@ MDX 插件配置位于 `next.config.ts`。文章加载与元数据读取逻辑�
 
 ### 部署
 
-项目可部署到支持 Next.js 的平台，例如[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flyuarcx%2Flyuarcx-blog&project-name=lyuarcx-blog&repository-name=lyuarcx-blog)。如需自行部署，可运行 `pnpm build` 后使用 `pnpm start` 启动生产服务。部署前请确认个人内容、PDF 和外部链接均已更新。
+项目可部署到支持 Next.js 的平台，例如[Vercel](https://vercel.com)。如需自行部署，可运行 `pnpm build` 后使用 `pnpm start` 启动生产服务。部署前请确认个人内容、PDF 和外部链接均已更新。
+
+你可以一键将属于你自己的**lyuarcx-blog**版本部署到 Vercel：
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flyuarcx%2Flyuarcx-blog&project-name=lyuarcx-blog&repository-name=lyuarcx-blog)
 
 ### 开源许可
 
@@ -315,7 +319,11 @@ MDX plugins are configured in `next.config.ts`. Post loading and metadata retrie
 
 ### Deployment
 
-The project can be deployed to any platform that supports Next.js, such as [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flyuarcx%2Flyuarcx-blog&project-name=lyuarcx-blog&repository-name=lyuarcx-blog). For a self-managed deployment, run `pnpm build` and then `pnpm start`. Make sure to update your personal content, PDF, and external links before deploying.
+The project can be deployed to any platform that supports Next.js, such as [Vercel](https://vercel.com). For a self-managed deployment, run `pnpm build` and then `pnpm start`. Make sure to update your personal content, PDF, and external links before deploying.
+
+You can deploy your own version of the **lyuarcx-blog** to Vercel with one click:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flyuarcx%2Flyuarcx-blog&project-name=lyuarcx-blog&repository-name=lyuarcx-blog)
 
 ### License
 
